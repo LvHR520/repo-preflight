@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repo-preflight"
+version = "0.1.0"
+description = "Catch the things that make strangers unable to install your repo, before you publish it"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "LvHR520" }]
+keywords = ["release", "preflight", "secrets", "crlf", "readme", "ci"]
+classifiers = [
+    "Environment :: Console",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/LvHR520/repo-preflight"
+Issues = "https://github.com/LvHR520/repo-preflight/issues"
+
+[project.scripts]
+repo-preflight = "repo_preflight.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

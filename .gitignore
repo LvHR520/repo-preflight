@@ -1,0 +1,27 @@
+# 依赖与构建产物
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+dist/
+build/
+*.egg-info/
+
+# 演示现场生成的仓库（examples/demo.py 的产物，不进仓库）
+demo/
+
+# 模型与日志（体积大 / 含本机信息）
+models/
+*.log
+*.tmp
+
+# 本地配置
+.env
+config.local.json
+.DS_Store
+Thumbs.db
+
+# 编辑器
+.vscode/
+.idea/
