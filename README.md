@@ -1,5 +1,7 @@
 # repo-preflight
 
+**English:** `repo-preflight` is a pre-publish health check for GitHub repositories: machine paths and secrets, broken Windows script line endings, dead README links and un-installable package layouts — one command, one report.
+
 > 发到 GitHub 之前，用一条命令查出会让陌生人装不起来的坑：本机路径和令牌、双击打不开的脚本、README 死链、装不起来的包结构。
 
 ![演示：同一个工具，坏仓库抓出 5 个阻断，干净仓库 0 阻断](docs/demo.gif)
